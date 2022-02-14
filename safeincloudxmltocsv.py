@@ -19,11 +19,6 @@ if __name__ == '__main__':
         root.remove(card)
         print 'Removed:', card.attrib['title']
     
-#     # Skipping templates for the time being
-#     for card in root.findall("./card[@template='true']"):
-#         root.remove(card)
-#         print 'Removed:', card.attrib['title']
-    
     # Find all the groups
     groups = {label.attrib['id']: label.attrib['name'] for label in root.findall("./label")}
     
